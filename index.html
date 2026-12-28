@@ -1,0 +1,43 @@
+
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Interactive Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <h1>QuizMaster</h1>
+        <p class="subtitle">Test Your Knowledge!</p>
+
+        <div class="quiz-box" id="quizBox">
+
+            <div class="quiz-header">
+                <span id="questionNumber">Question 1 / 5</span>
+                <span id="timer">Time: 30s</span>
+            </div>
+
+            <h2 id="question">Welcome to the Quiz!</h2>
+
+            <div id="answerButtons" class="answer-buttons">
+            </div>
+
+            <button id="nextButton">Next Question</button>
+
+        </div>
+
+        <div id="resultBox" class="result-box">
+            <h2>Quiz Completed!</h2>
+            <p id="scoreText"></p>
+            <button id="restartButton">Play Again</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
